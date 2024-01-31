@@ -1,6 +1,4 @@
-## User feedbacks
-
-### Pre-release v0.0.3
+## Pre-release v0.0.3
 
 1. Can't delete / create a new profile, really need this one to be a useful mod manager.
 2. It's hard to delete a lot of mods one by one, something like a select + delete similar to iphone gallery would be nice.
